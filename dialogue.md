@@ -39,16 +39,40 @@
 **Me:** We still have a few cars ahead, and we’re almost closing. We really don’t have time to fit yours in.
 
 
+6. Title: Long Wait on a Busy Weekend
 
 
+**Customer:** Can I get a wash now?
+**Me:** I’m sorry, we’re extremely busy right now. The wait is about an hour and a half.
+**Customer:** Wow, what’s going on? Why is the wait so long today?
+**Me:** It rained the past few days, and it’s the weekend on top of that — that’s why we’re so busy.
 
 
+7. Title: Best Time to Come Back
 
 
+**Customer:** Can I get a wash now?
+**Me:** I’m sorry, we’re really swamped today. The wait is about an hour and a half.
+**Customer:** Alright, I’ll come back tomorrow. What time would be better?
+**Me:** I’d suggest coming after 10 a.m. tomorrow. There won’t be as many cars then.
 
 
+8. Title: Checking the Wait Time on the App
 
 
+**Customer:** Hi, I grabbed a ticket, but the app says there are 10 numbers ahead of me. Do I really have to wait that long?
+**Me:** You can head over a few numbers before yours and check in with a staff member. Sometimes people cancel their spots, and you might be able to take one.
+**Customer:** Got it. Also, if I’m late, will I have to get a new ticket?
+**Me:** We handle that case by case. Usually you’ll need to wait through the next one to three cars before we can wash yours.
+
+
+9. Title: Checking Your Spot in Line
+
+
+**Customer:** Hi, I got my ticket. When will it be my turn?
+**Me:** It shows there are ten spots ahead of you. It’ll be about two hours.
+**Customer:** Wow, that’s a long wait!
+**Me:** I’ll try to help you out. You might want to grab your ticket an hour or two early next time.
 
 
 
