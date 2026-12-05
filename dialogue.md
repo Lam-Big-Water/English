@@ -1,3 +1,57 @@
+# queueing
+
+1. At the Car Wash
+**Customer:** Excuse me, how long’s the wait for a wash right now?
+**Me:** If nobody else pulls up, you’re next — around 15 minutes.
+**Customer:** Huh, why? I’m already here, aren’t I?
+**Me:** Sorry about that, sir. We take numbers through our app for the line. Walk-ins have to be added to the queue by a staff member.
+
+2. Checking the Wait Time on the Car Wash App
+
+**Customer:** Hi, I already downloaded your waitlist app. How do I find out how long I’ll be waiting?
+**Me:** Alright. Let’s say your number is 7, and the top right of the queue screen shows number 3. That means there are about four customers ahead of you. Our standard wash takes roughly 15 minutes per car, so you can multiply 4 by 15. That puts your wait around an hour.
+
+
+3. Title: Leaving the Car While Waiting for a Wash
+
+
+**Customer:** Hi, how long’s the wait for a car wash right now?
+**Me:** It’s about one or two cars ahead, so roughly 30 minutes.
+**Customer:** Can I leave my keys with you? I wanna run across the street to grab something, and I’ll be back in about half an hour.
+**Me:** Sorry, sir. We don’t offer valet driving for our car wash.
+
+
+4. Title: Waiting Policy at the Car Wash
+
+
+**Customer:** Hi, how long’s the wait for a wash right now?
+**Me:** There are one or two cars ahead of you, so about 30 minutes.
+**Customer:** Alright, I’ll come back in half an hour then.
+**Me:** Sorry about that. We use a ticket system, and customers keep coming in to get in line. You’ll need to stay here to keep your spot. If you leave, I can’t guarantee you won’t have to wait longer when you get back.
+
+
+5. Title: No More Cars for the Night
+
+
+**Customer:** Can I get a wash now?
+**Me:** Sorry, we can’t take any more cars for tonight.
+**Customer:** How come? I just need a quick exterior wash.
+**Me:** We still have a few cars ahead, and we’re almost closing. We really don’t have time to fit yours in.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 - selling
 
 
