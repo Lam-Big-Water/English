@@ -75,6 +75,41 @@
 **Me:** I’ll try to help you out. You might want to grab your ticket an hour or two early next time.
 
 
+# Pricing
+
+1. Title: Asking About Car Wash Pricing
+
+
+**Customer:** Hi, how much is the car wash?
+**Me:** Hi, it’s 276 HKD. That includes a hand wash on the exterior and interior vacuuming. Since we’re an express wash, we don’t clean the wheels or do full interior detailing.
+**Customer:** How long does it usually take for one car?
+**Me:** We try to finish up in 15–18 minutes.
+
+2. Title: Asking for Extra Wheel Cleaning
+
+
+**Customer:** Hi, how much is the car wash?
+**Me:** Hi, it’s 276 HKD. That includes a hand exterior wash and interior vacuuming. Since we’re an express wash, we don’t do wheel or full interior cleaning.
+**Customer:** What if I pay extra? Can you clean my wheels?
+**Me:** Sorry, sir. We don’t offer wheel cleaning with our express service because of our time limits. But you’re welcome to use one of our towels to wipe them down yourself.
+
+
+3. Title: Asking for Extra Interior Wipe-Down
+
+
+**Customer:** Hi, how much is the car wash?
+**Me:** Hi, it’s 276 HKD. That includes a hand exterior wash and interior vacuuming. Since we’re an express wash, we don’t clean the wheels or do interior detailing.
+**Customer:** What if I pay extra? Could you give the interior a quick wipe?
+**Me:** Sorry, sir. We don’t offer interior wiping for our express service because of our time constraints. I’d recommend booking our interior deep cleaning service instead.
+
+4. Title: Asking About a Car Wash Package
+
+
+**Customer:** Hi, how much is the car wash?
+**Me:** Hi, it’s 276 HKD.
+**Customer:** Do you have any packages? How much are they?
+**Me:** Yes, sir. This is our most popular package. It’s 1,888 HKD for 12 washes with vacuuming. And if you buy it today, I’ll throw in one more for free.
+
 
 - selling
 
