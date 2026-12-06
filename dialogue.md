@@ -129,6 +129,32 @@
 **Me:** Alright, sir. Take a look here. This is our Gold Premium membership plan. It’s 4,380 HKD and gets you daily car washes for a full year.
 
 
+7. Title: Learning About the Unlimited Wash Plan
+
+
+**Customer:** Hi, I’d like to ask about your unlimited wash plan. Does it mean I can wash my car as many times as I want?
+**Me:** Hi, sir. With this plan, you can come in for one wash per day, valid for a full year.
+**Customer:** One wash every day? Who has time to come here every single day?
+**Me:** You’d be surprised! A lot of our local customers stop by before or after work.
+
+
+8. Title: Negotiating a Better Price
+
+
+**Customer:** Can you do any better on the price?
+**Me:** Sure. If you get it today, I can give you our best rate at just 3,999. If you pay the regular price instead, I’ll throw in 12 free vacuums — that should cover you for the whole year.
+**Customer:** I’ll take it for 3,999. I don’t need the vacuum add-on.
+**Me:** Great, thank you! How would you like to pay?
+
+
+9. Title: Discussing Early Membership Renewal
+
+
+**Me:** Hi, I noticed your membership expires in a little over two months. Would you be interested in renewing early?
+**Customer:** When does it expire exactly?
+**Me:** It’s valid until February 31, 2027.
+**Customer:** Got it. I’ll think about it.
+
 - selling
 
 
