@@ -111,6 +111,24 @@
 **Me:** Yes, sir. This is our most popular package. It’s 1,888 HKD for 12 washes with vacuuming. And if you buy it today, I’ll throw in one more for free.
 
 
+5. Title: Checking the Coating Package Deal
+
+
+**Customer:** Hi, how much is the car wash?
+**Me:** Hi, it’s 276 HKD.
+**Customer:** Do you have any packages? How much are they?
+**Me:** Yeah, sir. This is our best-selling package. It’s 3,888 HKD and includes one coating service plus ten washes with interior vacuuming. And if you get it today, I’ll throw in one more wash and vacuum for free.
+
+
+6. Title: Asking for the Price List
+
+
+**Customer:** Hi, do you have a price list?
+**Me:** Hi, right over here. Is this your first time stopping by?
+**Customer:** Yeah, I live nearby. I saw your ad online and thought your prices looked good, so I came to check them out.
+**Me:** Alright, sir. Take a look here. This is our Gold Premium membership plan. It’s 4,380 HKD and gets you daily car washes for a full year.
+
+
 - selling
 
 
