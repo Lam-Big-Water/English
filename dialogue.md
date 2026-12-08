@@ -1,9 +1,13 @@
 # queueing
 
 1. At the Car Wash
+
 **Customer:** Excuse me, how long’s the wait for a wash right now?
+
 **Me:** If nobody else pulls up, you’re next — around 15 minutes.
+
 **Customer:** Huh, why? I’m already here, aren’t I?
+
 **Me:** Sorry about that, sir. We take numbers through our app for the line. Walk-ins have to be added to the queue by a staff member.
 
 2. Checking the Wait Time on the Car Wash App
