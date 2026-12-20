@@ -1,3 +1,12 @@
+# Title: Lost BMW Emblem
+
+**(Scene: At the car wash)**
+
+**Customer:** Hi, did anyone find a BMW emblem today? I noticed the one on my trunk was gone after my wash this morning.
+**Me:** No worries, sir. I’ll go check the wash bay for you right now.
+**Customer:** I think it must have gotten knocked off during the pressure wash.
+**Me:** I found it! Here you go!
+
 # queueing
 
 1. # Walk-In Waiting Behind App Queue
@@ -80,6 +89,20 @@
 **Me:** I’ll try to help you out. You might want to grab your ticket an hour or two early next time.
 
 
+
+
+10.  Title: Motorcycle Wash Inquiry
+
+
+**Customer:** Hi, do you wash motorcycles here?
+
+**Me:** We do, sir. But our detailer who handles that is off today. Could you leave your number? Our manager will get in touch to set up a time for you.
+
+**Customer:** Not today? Can’t you guys wash it for me now?
+
+**Me:** Sorry, sir. We only offer car washes.
+
+
 # Pricing
 
 1. Title: Asking About Car Wash Pricing
@@ -159,6 +182,17 @@
 **Customer:** When does it expire exactly?
 **Me:** It’s valid until February 31, 2027.
 **Customer:** Got it. I’ll think about it.
+
+10.  Title: Car Wash Pricing Options
+
+
+**Customer:** How much is a car wash?
+
+**Me:** It’s HK$276. That includes a hand wash on the exterior and vacuuming of your floor mats. Since we’re an express wash, we don’t clean the wheels, wipe down the interior or clean the windows.
+
+**Customer:** I see… How much for just the outside, no vacuuming?
+
+**Me:** That’ll be HK$178.
 
 - selling
 
