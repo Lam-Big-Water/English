@@ -102,6 +102,14 @@
 
 **Me:** Sorry, sir. We only offer car washes.
 
+11.  Title: App Queue Temporarily Down
+
+
+**Customer:** Hi, why can’t I grab a ticket on your queue app?
+**Me:** Sure thing. The dryer system on the wash machine is down, so we shut off the queue system. We’re running limited service right now.
+**Customer:** Oh, so can I still get a wash?
+**Me:** Yep, but it’ll take about 3 to 5 minutes longer than usual.
+
 
 # Pricing
 
