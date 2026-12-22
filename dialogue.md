@@ -7,6 +7,15 @@
 **Customer:** I think it must have gotten knocked off during the pressure wash.
 **Me:** I found it! Here you go!
 
+# Title: Chatting While Backing In
+
+**(Scene: At the car wash)**
+
+**Customer:** Wow, nice driving! You backed it right into that tight spot.
+**Me:** Thanks! I worked as a lot attendant for two years at the dealership across the street.
+**Customer:** No wonder! So why’d you switch over to working here at the car wash?
+**Me:** Haha, that dealership went out of business.
+
 # queueing
 
 1. # Walk-In Waiting Behind App Queue
