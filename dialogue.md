@@ -1,3 +1,22 @@
+# Title: Touchless vs Hand Wash
+
+**(Scene: At the car wash)**
+
+**Customer:** Hi, what’s the difference between your touchless wash and the hand wash?
+**Me:** With the touchless wash, the machine rinses the whole car automatically, so it won’t scratch your paint. For the hand wash, we use a wash mop to quickly apply suds and clean the body.
+**Customer:** I’ll go with the hand wash then. My car’s pretty dirty.
+**Me:** Alright.
+
+# Title: Where to Wait for the Car Wash
+
+**(Scene: At the car wash)**
+
+**Customer:** For the car wash, where should I pull in?
+**Me:** It’s not your turn yet. You’ve got about a 30-minute wait. There’s no parking space out front right now. Would you mind driving around the block and coming back?
+**Customer:** Can’t I park up ahead?
+**Me:** That’s the entrance for the auto shop next door. We can’t block that.
+
+
 # Title: Lost BMW Emblem
 
 **(Scene: At the car wash)**
