@@ -1,11 +1,26 @@
-# Title: Touchless vs Hand Wash
+# Question
 
-**(Scene: At the car wash)**
+1. Title: Touchless vs Hand Wash
+
 
 **Customer:** Hi, what’s the difference between your touchless wash and the hand wash?
-**Me:** With the touchless wash, the machine rinses the whole car automatically, so it won’t scratch your paint. For the hand wash, we use a wash mop to quickly apply suds and clean the body.
+
+**Me:** With the touchless wash, the machine rinses and soaks the whole car automatically, so it won’t scratch your paint. For the hand wash, we use a wash mop to quickly wipe down the body.
+
 **Customer:** I’ll go with the hand wash then. My car’s pretty dirty.
+
 **Me:** Alright.
+
+2. # Title: Late for a WhatsApp Booking
+
+**Customer:** Hi, I booked with your manager Raymond on WhatsApp for a wash this afternoon. Can I pull in now?
+
+**Me:** You’re Sam, right? Sorry about this. Raymond told me you’d be here at 5 PM, but it’s already 5:40. Your time slot’s passed. There are two cars ahead of you now. Are you okay with waiting?
+
+**Customer:** Oh, my bad. I hit traffic on the way. That’s fine, I can wait.
+
+**Me:** I appreciate that.
+
 
 # Title: Where to Wait for the Car Wash
 
